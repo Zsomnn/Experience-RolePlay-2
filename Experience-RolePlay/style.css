@@ -1,0 +1,51 @@
+body{
+background-image: url(Hatter.jpg);
+background-size: cover;
+background-attachment: fixed;
+background-position: center;
+}
+
+h2{
+    color: lightblue;
+    border-color: white;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 25px;
+    width: 150px;
+    text-align: center;
+    background-color: gray;
+
+}
+h1{
+    color: white;
+    text-align: center;
+}
+p{
+    font-size: 35px;
+    color: cadetblue;
+    text-shadow: 3px 3px 5px blue;
+    
+    
+}
+
+.kep1{
+    float: left;
+    margin-right: 30px;
+    box-shadow: 5px 5px 8px grey;
+}
+ul{
+    font-size: 35px;
+    color: cadetblue;
+    margin-left: 35px;
+    text-shadow: 3px 3px 5px blue;
+}
+.kep2{
+    float: right;
+    margin-right: 200px;
+    box-shadow: 5px 5px 8px grey;
+}
+.kep3{
+    float: right;
+    margin-right: 200px;
+    box-shadow: 5px 5px 8px grey;
+}
